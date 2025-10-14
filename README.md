@@ -1,2 +1,2 @@
-# primer-repositorio
+# mi-primer-redmi 
 prectica de repositorio
